@@ -193,7 +193,7 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@iconify/json':
-        specifier: ^2.2.565
+        specifier: ^2.2.566
         version: 2.2.566
       '@iconify/tailwind4':
         specifier: ^1.2.3
