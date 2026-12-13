@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/react-tailwind
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/react-tailwind)
@@ -7,13 +11,17 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/react-tailwind/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
-![React Tailwind](assets/readme/hero.svg)
-
----
-
 [中文](./readme/README-CN.md) | [日本語](./readme/README-JP.md) | [Русский язык](./readme/README-RU.md)
 
-> A modern UI development template integrating React and Tailwind CSS, with Rsbuild, TypeScript, ESLint (Antfu config), and Iconify support.
+> Minimal React 19 + Tailwind CSS 4 starter built on Rsbuild, TypeScript, and Iconify.
+
+![React Tailwind](assets/readme/hero.svg)
+
+![React Tailwind preview](assets/readme/preview.jpeg)
+
+## 🚀 Live demo
+
+[trapar-waves.github.io/react-tailwind](https://trapar-waves.github.io/react-tailwind/)
 
 ![Features](assets/readme/headers/features.svg)
 
@@ -24,22 +32,6 @@
 - **Type Safety:** Utilizes TypeScript (v5.9.x) to enhance code reliability and provide robust type checking during development.
 - **Focus on Code Quality:** Includes ESLint with `@antfu/eslint-config` for linting and enforcing best practices in the codebase.
 - **Git Hooks:** Integrated `husky` and `lint-staged` for pre-commit checks.
-
-## GitHub Pages
-
-Pushing a version tag matching `v*` runs [`.github/workflows/pages.yml`](./.github/workflows/pages.yml), which builds with `BASE_PATH=/<repository-name>/`, copies `dist/index.html` to `dist/404.html` for SPA routing, and deploys to GitHub Pages. In the repository **Settings → Pages**, set **Source** to **GitHub Actions** once.
-
-Local subpath check (Unix-like shell):
-
-```bash
-BASE_PATH=/react-tailwind/ pnpm run build && pnpm preview
-```
-
-PowerShell:
-
-```powershell
-$env:BASE_PATH="/react-tailwind/"; pnpm run build; pnpm preview
-```
 
 ![Tech Stack](assets/readme/headers/tech-stack.svg)
 
@@ -57,28 +49,24 @@ See the [package.json](./package.json) for a full list of dependencies.
 
 ### Prerequisites
 
-- Node.js (>= 18.x recommended)
-- Package manager (npm, yarn, or pnpm)
+- Node.js >= 24
+- pnpm, npm, or bun
 
 ### Installation
 
-1. Create a new project using the template:
+```bash
+pnpm create trapar-waves
+```
 
-   ```bash
-   pnpm create trapar-waves
-   ```
+Alternative package managers:
 
-2. Navigate to your project directory and install dependencies:
+```bash
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
+```
 
-   ```bash
-   pnpm install
-   ```
-
-3. Start the development server:
-
-   ```bash
-   pnpm dev
-   ```
+Then pick the `react-tailwind` template, install dependencies with `pnpm install`, and start with `pnpm dev`.
 
 ![Project Structure](assets/readme/headers/project-structure.svg)
 
@@ -93,6 +81,29 @@ See the [package.json](./package.json) for a full list of dependencies.
 ├── eslint.config.js  # ESLint configuration
 └── package.json      # Project dependencies and scripts
 ```
+
+## 🧹 Checklist
+
+- [ ] Update `name` and `description` in `package.json`
+- [ ] Replace the page title and favicon
+- [ ] Change the copyright holder in `LICENSE`
+- [ ] Delete `release.yml` (it publishes to npm) and any `pages.yml` you do not need
+- [ ] Set `BASE_PATH` when deploying under a sub-path
+- [ ] Remove the demo data
+
+## 🧭 Which template?
+
+| Template | Choose it when you need |
+|---|---|
+| React Tailwind | the smallest React + Tailwind base |
+| React Mantine Tailwind | ready-made Mantine components plus Tailwind utilities |
+| React TanStack | type-safe routing and server-state caching |
+| React Ant Design Pro | an enterprise admin or dashboard shell |
+| React Three MapLibre | 3D maps on MapLibre |
+| React VisGL MapLibre | large-scale geospatial visualisation with Deck.gl |
+| Vue Tailwind | a minimal Vue 3 base |
+| CLI Template | a Node CLI with bundling and colored logs |
+| LLM Template | a typed AI app with tests |
 
 ![Contributing](assets/readme/headers/contributing.svg)
 
@@ -115,5 +126,11 @@ MIT License © 2025 Trapar Waves
 
 ## 🔗 Links
 
-- **Repository:** [https://github.com/Trapar-waves/react-tailwind](https://github.com/Trapar-waves/react-tailwind)
-- **Issues:** [https://github.com/Trapar-waves/react-tailwind/issues](https://github.com/Trapar-waves/react-tailwind/issues)
+- **Repository:** https://github.com/Trapar-waves/react-tailwind
+- **Issues:** https://github.com/Trapar-waves/react-tailwind/issues
+- **Website:** https://trapar-waves.github.io/website/
+- **Docs:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Named after the trapar waves of Eureka Seven — we just build templates that ride them.

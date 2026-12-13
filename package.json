@@ -3,14 +3,14 @@
   "type": "module",
   "version": "2.0.2",
   "packageManager": "pnpm@12.28.0",
-  "description": "A modern UI development template integrating React and Tailwind CSS, with Rsbuild, TypeScript, ESLint (Antfu config), and Iconify support.",
+  "description": "Minimal React 19 + Tailwind CSS 4 starter built on Rsbuild, TypeScript, and Iconify.",
   "author": {
     "email": "admin@rikka.cc",
     "name": "Rikka",
     "url": "https://github.com/Muromi-Rikka"
   },
-  "homepage": "https://github.com/Trapar-waves/react-tailwind",
-  "licence": "MIT",
+  "homepage": "https://trapar-waves.github.io/website/templates/react-tailwind/",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Trapar-waves/react-tailwind.git"

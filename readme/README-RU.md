@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/react-tailwind
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/react-tailwind)
@@ -7,13 +11,17 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/react-tailwind/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
-![React Tailwind](../assets/readme/hero.svg)
-
----
-
 [English](../README.md) | [中文](./README-CN.md) | [日本語](./README-JP.md)
 
-> Современный шаблон разработки UI, интегрирующий React и Tailwind CSS, с поддержкой Rsbuild, TypeScript, ESLint (конфигурация Antfu) и Iconify.
+> Минимальный стартер React 19 + Tailwind CSS 4 на Rsbuild, TypeScript и Iconify.
+
+![React Tailwind](../assets/readme/hero.svg)
+
+![React Tailwind превью](../assets/readme/preview.jpeg)
+
+## 🚀 Демо
+
+[trapar-waves.github.io/react-tailwind](https://trapar-waves.github.io/react-tailwind/)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -39,30 +47,26 @@
 
 ![Getting Started](../assets/readme/headers/getting-started.svg)
 
-## Предварительные требования
+### Предварительные требования
 
-- Node.js (рекомендуется >= 18.x)
-- Менеджер пакетов (npm, yarn или pnpm)
+- Node.js >= 24
+- pnpm, npm или bun
 
 ### Установка
 
-1. Создайте новый проект с помощью шаблона:
+```bash
+pnpm create trapar-waves
+```
 
-   ```bash
-   pnpm create trapar-waves
-   ```
+Другие пакетные менеджеры:
 
-2. Перейдите в директорию проекта и установите зависимости:
+```bash
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
+```
 
-   ```bash
-   pnpm install
-   ```
-
-3. Запустите сервер разработки:
-
-   ```bash
-   pnpm dev
-   ```
+Затем выберите шаблон `react-tailwind`, установите зависимости командой `pnpm install` и запустите `pnpm dev`.
 
 ![Project Structure](../assets/readme/headers/project-structure.svg)
 
@@ -77,6 +81,29 @@
 ├── eslint.config.js  # Конфигурация ESLint
 └── package.json      # Зависимости и скрипты проекта
 ```
+
+## 🧹 Чек-лист
+
+- [ ] Измените `name` и `description` в `package.json`
+- [ ] Замените заголовок страницы и favicon
+- [ ] Укажите своего правообладателя в `LICENSE`
+- [ ] Удалите `release.yml` (он публикует пакет в npm) и ненужный `pages.yml`
+- [ ] Задайте `BASE_PATH`, если сайт разворачивается по подпути
+- [ ] Удалите демонстрационные данные
+
+## 🧭 Какой шаблон выбрать
+
+| Шаблон | Когда выбирать |
+|---|---|
+| React Tailwind | нужен минимальный каркас React + Tailwind |
+| React Mantine Tailwind | нужны готовые компоненты Mantine вместе с утилитами Tailwind |
+| React TanStack | нужны типобезопасный роутинг и кэш серверного состояния |
+| React Ant Design Pro | нужен корпоративный каркас админки или дашборда |
+| React Three MapLibre | нужны 3D-карты на MapLibre |
+| React VisGL MapLibre | нужна масштабная геовизуализация на Deck.gl |
+| Vue Tailwind | нужен минимальный каркас Vue 3 |
+| CLI Template | нужен CLI на Node с бандлингом и цветными логами |
+| LLM Template | нужно типизированное AI-приложение с тестами |
 
 ![Contributing](../assets/readme/headers/contributing.svg)
 
@@ -99,5 +126,11 @@ MIT License © 2025 Trapar Waves
 
 ## 🔗 Ссылки
 
-- **Репозиторий:** [https://github.com/Trapar-waves/react-tailwind](https://github.com/Trapar-waves/react-tailwind)
-- **Issues:** [https://github.com/Trapar-waves/react-tailwind/issues](https://github.com/Trapar-waves/react-tailwind/issues)
+- **Репозиторий:** https://github.com/Trapar-waves/react-tailwind
+- **Issues:** https://github.com/Trapar-waves/react-tailwind/issues
+- **Сайт:** https://trapar-waves.github.io/website/
+- **Документация:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Название вдохновлено волнами трапар из «Эврики 7» — мы просто делаем шаблоны, которые на них катаются.
